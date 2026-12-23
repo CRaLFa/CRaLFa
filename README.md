@@ -19,7 +19,7 @@ I love [Go](https://go.dev/), [TypeScript](https://www.typescriptlang.org/) and 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CRaLFa&hide_border=true&area=true&bg_color=0D1117&color=C9D1D9&line=00ADD8&point=58A6FF&title_color=00ADD8&area_color=00ADD8" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=CRaLFa&hide_border=true&area=true&bg_color=FFFFFF&color=1F2328&line=0E7490&point=0891B2&title_color=0E7490&area_color=0E7490" alt="Contribution Activity Graph" /></picture>
 
 ### Language
-[![My Skills](https://skillicons.dev/icons?i=go,typescript,javascript,python,rust,bash,powershell&perline=7)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=go,typescript,javascript,python,rust,java,cs,bash,powershell&perline=9)](https://skillicons.dev)
 
 ### Editor
 [![My Skills](https://skillicons.dev/icons?i=vim,vscode&perline=5)](https://skillicons.dev)
@@ -27,8 +27,8 @@ I love [Go](https://go.dev/), [TypeScript](https://www.typescriptlang.org/) and 
 ### OS
 [![My Skills](https://skillicons.dev/icons?i=windows,ubuntu&perline=5)](https://skillicons.dev)
 
-### Frameworks
-[![My Skills](https://skillicons.dev/icons?i=vue,vite,deno,nodejs&perline=5)](https://skillicons.dev)
+### Frameworks & Runtimes
+[![My Skills](https://skillicons.dev/icons?i=vue,react,deno,nodejs,webassembly&perline=5)](https://skillicons.dev)
 
 ### Infrastructure
 [![My Skills](https://skillicons.dev/icons?i=gcp,cloudflare,docker,terraform,mysql,sqlite&perline=6)](https://skillicons.dev)
